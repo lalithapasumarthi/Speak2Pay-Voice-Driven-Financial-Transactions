@@ -1,0 +1,27 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+myenv/
+.venv/
+venv/
+env/
+
+# Secrets and local runtime artifacts
+.env
+encryption.key
+output.mp3
+recorded_audio.wav
+temp_recording.wav
+
+# Local data
+database/
+
+# IDE and tooling
+.vscode/
+.idea/
+*.log
